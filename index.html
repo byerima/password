@@ -1,0 +1,45 @@
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Générateur de Mot de Passe</h1>
+
+    <div class="settings">
+      <label>
+        <input type="checkbox" id="majuscules" checked>
+        Majuscules (A-Z)
+      </label>
+      <label>
+        <input type="checkbox" id="minuscules" checked>
+        Minuscules (a-z)
+      </label>
+      <label>
+        <input type="checkbox" id="chiffres" checked>
+        Chiffres (0-9)
+      </label>
+      <label>
+        <input type="checkbox" id="special" checked>
+        Caractères spéciaux (!@#$...)
+      </label>
+
+      <label>
+        Longueur : 
+        <input type="number" id="longueur" value="12" min="4" max="64">
+      </label>
+
+      <button id="generer">Générer</button>
+    </div>
+
+    <div class="result">
+      <p>Mots de passe généré :</p>
+      <input type="text" id="motdepasse" readonly>
+    </div>
+  </div>
+
+</body>
+</html>
